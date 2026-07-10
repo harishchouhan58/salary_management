@@ -1,0 +1,53 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum EmployeeStatus {
+  ACTIVE
+  INACTIVE
+}
+
+model Employee {
+  id           String           @id @default(cuid())
+  employeeCode String           @unique
+  firstName    String
+  lastName     String
+  email        String           @unique
+  department   String
+  designation  String
+  country      String
+  status       EmployeeStatus   @default(ACTIVE)
+
+  salaries     Salary[]
+
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Salary {
+  id            String   @id @default(cuid())
+
+  employeeId    String
+  employee      Employee @relation(fields: [employeeId], references: [id], onDelete: Cascade)
+
+  baseSalary    Float
+
+  bonus         Float @default(0)
+
+  allowance     Float @default(0)
+
+  deduction     Float @default(0)
+
+  currency      String
+
+  effectiveFrom DateTime
+
+  effectiveTo   DateTime?
+
+  createdAt     DateTime @default(now())
+}
