@@ -174,26 +174,6 @@ DELETE /api/employees/:id
 
 ---
 
-## 📊 Screenshots
-
-### Dashboard
-
-_Add Screenshot_
-
-### Employee List
-
-_Add Screenshot_
-
-### Employee Details
-
-_Add Screenshot_
-
-### Analytics
-
-_Add Screenshot_
-
----
-
 ## 🔮 Future Improvements
 
 - Authentication & Authorization
@@ -210,5 +190,5 @@ _Add Screenshot_
 
 **Harish Chouhan**
 
-- GitHub: https://github.com/your-github
-- LinkedIn: https://linkedin.com/in/your-linkedin
+- GitHub: https://github.com/harishchouhan58/salary_management
+- LinkedIn: https://www.linkedin.com/in/harish-chouhan-939645b4/

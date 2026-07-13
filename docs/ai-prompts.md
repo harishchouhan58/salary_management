@@ -2,7 +2,7 @@
 
 ## AI Tools Used
 
-- ChatGPT
+- Claude/ChatGPT
 
 ---
 
@@ -45,3 +45,4 @@ AI helped reduce development time while allowing me to focus on:
 - Architecture
 - User experience
 - Debugging
+- For perform tests
